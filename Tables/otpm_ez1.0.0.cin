@@ -3,7 +3,7 @@
 # 輕鬆表格.cin格式檔頭
 # 原創：高衡緒、蕭易玄
 # 維護：Jeremy Dshu(richard.chu216@outlook.com)
-#
+# 新增與刪除請參考change.md
 %gen_inp
 %ename OpenTPM_EZ_1.0.0
 %cname 開放打字機器_輕鬆
